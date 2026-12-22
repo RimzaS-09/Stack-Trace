@@ -5,7 +5,7 @@ module:
     - path: github.com/imfing/hextra
 caches:
   images:
-    dir: :cacheDir/imagesS
+    dir: :cacheDir/images
 
   
 params:
@@ -13,8 +13,6 @@ params:
     displayCopyright: false
     displayPoweredBy: false
   
-  page:
-    width: 
   navbar:
     displayTitle: true
     displayLogo: true

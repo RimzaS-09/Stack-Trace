@@ -7,7 +7,7 @@ cascade:
     type: docs
 ---
 
-I decided to create some presentation slides, both for my own personal use to learn more manim, but also to share it with others who might want to use it in their own slideshows. Feel free to see the original manim source code on my github.
+I decided to create some presentation slides, both for my own personal use to learn more manim, but also to share it with others who might want to use it in their own slideshows. Feel free to see the [original manim source code on my GitHub](https://github.com/RimzaS-09/Manim-Projects).
 <br>
 <br>
 

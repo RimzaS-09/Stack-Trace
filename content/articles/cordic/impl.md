@@ -2,13 +2,13 @@
 draft : false
 title : "A pythonic implementation of the CORDIC algorithm"
 toc: true
-prev: impl
+prev: /articles/cordic/
 next: presentation
 cascade:
     type: docs
 ---
 
-```python {filename="hello.py"}
+```python {filename="cordic.py"}
 import numpy as np
 
 def cordic_angles(target_angle, iterations=16):
